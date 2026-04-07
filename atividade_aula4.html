@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Banho e tosa" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="#home">Home</a>
+    <h1>Agendamento para banho e tosa</h1>
+    <h2>Faça seu agendamento com pelo menos 48 horas de antecedência</h2>
+        <fieldset>
+             <legend>Identificação do dono do animal</legend>
+        <div>
+            <p>
+        <label for="">Nome:</label>
+        <input type="text" name="nome" id="nome" placeholder="Digite o nome do dono do animal" size="50">
+            </p>
+            <p>
+        <label for="">Endereço:</label>
+        <input type="text" name="" id="" placeholder="Digite o endereço" size="50"> <br>
+            </p>
+            </p>
+        <label for="">CEP:</label>
+        <input type="number" name="cep" id="cep" placeholder="XXXXX-XXX" size="30"><br>
+            </p>
+            <p>
+                <label for="">Email:</label>
+                <input type="text" name="email" id="email" placeholder="Digite o endereço de email" size="50">
+            </p>
+            <p>
+                <label for="">Tel/Cel:</label>
+                <input type="number" name="tel" id="tel" placeholder="99 99999-9999">
+            </p>
+        </div>
+    </fieldset> 
+
+    <fieldset>
+        <legend>Animal</legend>
+        <div>
+            <p>
+                <label for="">Nome</label>
+                <input type="text" name="nomeA" id="nomeA" placeholder="Digite o nome do animal" size="50">
+            </p>
+            <p>
+                <label for="">Porte do cão:</label>
+                <input type="radio">
+                <label for="">Pequeno</label>
+                <input type="radio">
+                <label for="">Médio</label>
+                <input type="radio">
+                <label for="">Grande</label>
+            </p>
+            <p>
+                <label for="">Tipo de tosa:</label>
+                <select name="" id="">
+                    <option value="">Nenhum</option>
+                    <option value="">Total</option>
+                    <option value="">Parcial</option>
+                </select>
+            </p>
+            <p>
+                <label for="">Observações:</label>
+                <textarea name="" id="" cols="50" rows="3" placeholder="Digite alguma informação do animal se necessário"></textarea>
+            </p>
+        </div>
+    </fieldset>
+    <fieldset>
+        <legend>Hórario - Obs: Não atendemos aos domingos e às segundas-feiras</legend>
+
+        <p><label for="">Indique os dias da semana de sua preferência:</label></p>
+        <div>
+            <input type="checkbox">
+            <label for="">Terça-feira</label>
+            <input type="checkbox">
+            <label for="">Quarta-feira</label>
+            <input type="checkbox">
+            <label for="">Quinta-feira</label>
+            <input type="checkbox">
+            <label for="">Sexta-feira</label>
+            <input type="checkbox">
+            <label for="">Sábado</label>
+        </div>
+
+        <div>
+            <p>
+                <label for="">Primeira opção de horário:</label>
+                <input type="date" size="30">
+            </p>
+        </div>
+
+        <div>
+            <p>
+                <label for="">Segunda opção de horário:</label>
+                <input type="date" size="30">
+            </p>
+        </div>
+
+    </fieldset>
+
+    <input type="submit" value="Enviar">
+</body>
+</html>
